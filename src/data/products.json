@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "name": "Classic Watch",
+      "price": 1200,
+      "category": "Watches",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "Leather Shoes",
+      "price": 3500,
+      "category": "Footwear",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "Wireless Headphones",
+      "price": 1800,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 4,
+      "name": "Sunglasses",
+      "price": 899,
+      "category": "Accessories",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 5,
+      "name": "Backpack",
+      "price": 1299,
+      "category": "Bags",
+      "image": "https://via.placeholder.com/150"
+    }
+  ]
+  
